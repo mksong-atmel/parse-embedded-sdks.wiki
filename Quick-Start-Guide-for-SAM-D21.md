@@ -4,14 +4,12 @@
 
 * Download the Atmel Studio< http://www.atmel.com/tools/ATMELSTUDIO.aspx > and install it.
 
-* Download the Starter Project< /*need to update*/ > and unzip it. For your information, the firmware version of the WINC1500 should be 19.2.1. Please refer to [this link](https://github.com/mksong-atmel/parse-embedded-sdks/wiki/How-to-update-WINC1500-firmware).
-
 * Connect the WINC1500 board to the EXT1 of the D21.
 ![](https://github.com/mksong-atmel/parse-embedded-sdks/blob/master/samd21/images/SAMD21_WINC1500.jpg)
 
 * Connect the DEBUG USB of the D21 board to Windows PC.
 
-* Open samd21\samples\quick_start\quick_start.atsln file.
+* Open samd21\samples\quick_start\quick_start.atsln file. For your information, the firmware version of the WINC1500 should be 19.2.1. Please refer to [this link](https://github.com/mksong-atmel/parse-embedded-sdks/wiki/How-to-update-WINC1500-firmware).
 
 * In main.c file, at beginning of the main() function, change the following three lines to configure your WiFi.
 
