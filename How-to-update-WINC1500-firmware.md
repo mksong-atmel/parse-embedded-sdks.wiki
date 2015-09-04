@@ -5,7 +5,7 @@ If not, you should get an error as below.
 
 ![](https://github.com/mksong-atmel/parse-embedded-sdks/blob/master/samd21/images/MismatchFirmwareVersion.jpg)
 
-Now, two samples of the SAMD21 use 19.2.1 version. So WINC1500 firmware must use 19.2.1 version.
+Now, two samples of the SAMD21 use 19.2.1 version. So WINC1500 firmware must be 19.2.1 version.
 
 # Version 19.2.1
 
